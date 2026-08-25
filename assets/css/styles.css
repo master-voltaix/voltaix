@@ -913,10 +913,65 @@ button, input, textarea{ font: inherit; color: inherit; }
   display: grid;
   grid-template-columns: 1fr auto;
   gap: 2rem 3rem;
-  align-items: center;
+  align-items: start;
   padding-bottom: clamp(2.5rem, 5vw, 4rem);
   border-bottom: 1px solid var(--line-dark);
 }
+.footer__left{
+  display: flex;
+  flex-direction: column;
+  gap: clamp(1.75rem, 3.5vw, 2.75rem);
+}
+
+/* portfolio companies — compact icon + domain row */
+.footer__pf-h{
+  color: var(--on-dark-dim);
+  margin-bottom: 1rem;
+}
+.pf{
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1.5rem;
+}
+.pf__link{
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+}
+.pf__icon{
+  width: 28px;
+  height: 28px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line-dark);
+  font-family: var(--mono);
+  font-size: .563rem;
+  letter-spacing: .04em;
+  color: var(--on-dark-mute);
+  transition: border-color .35s var(--ease), color .35s var(--ease), background .35s var(--ease);
+}
+.pf__text{ display: flex; flex-direction: column; gap: .1rem; }
+.pf__name{
+  font-size: .875rem;
+  letter-spacing: -.01em;
+  color: var(--on-dark);
+  transition: color .3s var(--ease);
+}
+.pf__url{
+  font-family: var(--mono);
+  font-size: .625rem;
+  letter-spacing: .08em;
+  color: var(--on-dark-dim);
+  transition: color .3s var(--ease);
+}
+.pf__link:hover .pf__icon{
+  border-color: var(--volt);
+  color: var(--volt);
+  background: var(--volt-soft);
+}
+.pf__link:hover .pf__name{ color: var(--volt); }
+.pf__link:hover .pf__url{ color: var(--on-dark-mute); }
 .footer__links{ display: flex; gap: 2rem; flex-wrap: wrap; }
 .footer__links a{
   font-family: var(--mono);

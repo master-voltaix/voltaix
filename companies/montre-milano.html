@@ -356,12 +356,33 @@
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
   <div class="shell footer__inner">
-    <a class="brand brand--lg" href="../index.html" aria-label="Voltaix Media — home">
-      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
-        <path d="M6 8l10 18L26 8" fill="none" stroke="currentColor" stroke-width="2.2"/>
-      </svg>
-      <span class="brand__text">Voltaix<em>Media</em></span>
-    </a>
+    <div class="footer__left">
+      <a class="brand brand--lg" href="../index.html" aria-label="Voltaix Media — home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M6 8l10 18L26 8" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        </svg>
+        <span class="brand__text">Voltaix<em>Media</em></span>
+      </a>
+
+      <div class="footer__pf">
+        <p class="footer__pf-h mono">Portfolio companies</p>
+        <ul class="pf">
+          <li>
+            <a class="pf__link" href="montre-milano.html">
+              <span class="pf__icon" aria-hidden="true">MM</span>
+              <span class="pf__text">
+                <span class="pf__name">Montre Milano</span>
+                <span class="pf__url">montremilano.com</span>
+              </span>
+            </a>
+          </li>
+          <!-- Add the remaining companies here, one <li> per brand. Copy the block
+               above and swap: the href, the two-letter monogram, the name and the
+               domain. Point href at a /companies/ page where one exists, otherwise
+               straight at the live site with target="_blank" rel="noopener". -->
+        </ul>
+      </div>
+    </div>
 
     <nav class="footer__links" aria-label="Footer">
       <a href="../index.html#about">About</a>
